@@ -27,7 +27,7 @@ This estimate is probably optimistic, because the same folds were used to choose
 ## Files
 - `train.py`: trains the final model and creates the submission file
 - `requirements.txt`: Python libraries needed
-- `climate-risk-health-prediction.ipynb`: exploration and experiments
+- `climate-risk-health-prediction (2).ipynb`: exploration and experiments
 
 ## How to run
 1. Download the data from Zindi into a `data/` folder.
